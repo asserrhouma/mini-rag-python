@@ -1,0 +1,258 @@
+[
+  {
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "reponse": "list.append()",
+    "sources": [
+      {
+        "id": "C042",
+        "fichier": "01-bases.pdf",
+        "page": 8,
+        "debut": 0,
+        "fin": 419,
+        "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+        "score": 0.76009
+      },
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.6964
+      }
+    ],
+    "passages": [
+      {
+        "id": "C042",
+        "fichier": "01-bases.pdf",
+        "page": 8,
+        "debut": 0,
+        "fin": 419,
+        "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+        "score": 0.76009
+      },
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.6964
+      },
+      {
+        "id": "C088",
+        "fichier": "02-structures.pdf",
+        "page": 6,
+        "debut": 1043,
+        "fin": 1461,
+        "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+        "score": 0.60524
+      }
+    ],
+    "etat": "Qwen2.5 · 1,5B",
+    "prompt": "Extraits du tutoriel Python\n[C042] Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make\n\n[C058] 5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant\n\nQuestion de l'étudiant\nQuelle méthode ajoute un élément à la fin d’une liste en Python ?\nRéponse attendue en français, très brève. Pour une question sur une méthode ou un opérateur, donne uniquement son nom ou son symbole. Réponds à chaque partie de la question. N'ajoute aucun exemple."
+  },
+  {
+    "question": "Quel opérateur permet de calculer une puissance en Python ?",
+    "reponse": "**",
+    "sources": [
+      {
+        "id": "C009",
+        "fichier": "01-bases.pdf",
+        "page": 2,
+        "debut": 350,
+        "fin": 767,
+        "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+        "score": 0.67347
+      }
+    ],
+    "passages": [
+      {
+        "id": "C009",
+        "fichier": "01-bases.pdf",
+        "page": 2,
+        "debut": 350,
+        "fin": 767,
+        "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+        "score": 0.67347
+      },
+      {
+        "id": "C006",
+        "fichier": "01-bases.pdf",
+        "page": 1,
+        "debut": 1734,
+        "fin": 2153,
+        "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+        "score": 0.51641
+      },
+      {
+        "id": "C012",
+        "fichier": "01-bases.pdf",
+        "page": 2,
+        "debut": 1390,
+        "fin": 1733,
+        "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+        "score": 0.50859
+      }
+    ],
+    "etat": "Qwen2.5 · 1,5B",
+    "prompt": "Extraits du tutoriel Python\n[C009] 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>\n\nQuestion de l'étudiant\nQuel opérateur permet de calculer une puissance en Python ?\nRéponse attendue en français, très brève. Pour une question sur une méthode ou un opérateur, donne uniquement son nom ou son symbole. Réponds à chaque partie de la question. N'ajoute aucun exemple."
+  },
+  {
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste et quel opérateur donne le reste d’une division entière ?",
+    "reponse": "list.append(value, /) %",
+    "sources": [
+      {
+        "id": "C008",
+        "fichier": "01-bases.pdf",
+        "page": 2,
+        "debut": 0,
+        "fin": 420,
+        "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+        "score": 0.86364
+      },
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.77245
+      }
+    ],
+    "passages": [
+      {
+        "id": "C008",
+        "fichier": "01-bases.pdf",
+        "page": 2,
+        "debut": 0,
+        "fin": 420,
+        "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+        "score": 0.86364
+      },
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.77245
+      },
+      {
+        "id": "C042",
+        "fichier": "01-bases.pdf",
+        "page": 8,
+        "debut": 0,
+        "fin": 419,
+        "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+        "score": 0.68306
+      }
+    ],
+    "etat": "Qwen2.5 · 1,5B",
+    "prompt": "Extraits du tutoriel Python\n[C008] Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +\n\n[C058] 5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant\n\nQuestion de l'étudiant\nQuelle méthode ajoute un élément à la fin d’une liste et quel opérateur donne le reste d’une division entière ?\nRéponse attendue en français, très brève. Pour une question sur une méthode ou un opérateur, donne uniquement son nom ou son symbole. Réponds à chaque partie de la question. N'ajoute aucun exemple."
+  },
+  {
+    "question": "Comment rajouter une valeur en fin de liste ?",
+    "reponse": "list.append(value)",
+    "sources": [
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.5695
+      },
+      {
+        "id": "C088",
+        "fichier": "02-structures.pdf",
+        "page": 6,
+        "debut": 1043,
+        "fin": 1461,
+        "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+        "score": 0.54085
+      },
+      {
+        "id": "C042",
+        "fichier": "01-bases.pdf",
+        "page": 8,
+        "debut": 0,
+        "fin": 419,
+        "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+        "score": 0.52955
+      }
+    ],
+    "passages": [
+      {
+        "id": "C058",
+        "fichier": "02-structures.pdf",
+        "page": 1,
+        "debut": 0,
+        "fin": 420,
+        "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+        "score": 0.5695
+      },
+      {
+        "id": "C088",
+        "fichier": "02-structures.pdf",
+        "page": 6,
+        "debut": 1043,
+        "fin": 1461,
+        "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+        "score": 0.54085
+      },
+      {
+        "id": "C042",
+        "fichier": "01-bases.pdf",
+        "page": 8,
+        "debut": 0,
+        "fin": 419,
+        "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+        "score": 0.52955
+      }
+    ],
+    "etat": "Qwen2.5 · 1,5B",
+    "prompt": "Extraits du tutoriel Python\n[C058] 5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant\n\n[C088] en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,\n\n[C042] Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make\n\nQuestion de l'étudiant\nComment rajouter une valeur en fin de liste ?\nRéponse attendue en français, très brève. Pour une question sur une méthode ou un opérateur, donne uniquement son nom ou son symbole. Réponds à chaque partie de la question. N'ajoute aucun exemple."
+  },
+  {
+    "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "passages": [
+      {
+        "id": "C056",
+        "fichier": "01-bases.pdf",
+        "page": 10,
+        "debut": 686,
+        "fin": 1101,
+        "texte": "= 0, 1 >>> while a < 1000: ... print(a, end=',') ... a, b = b, a+b ... 0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987, Notes [1] Puisque ** est prioritaire sur -, -3 ** 2 est interprété -(3 ** 2) et vaut donc -9. Pour éviter cela et obtenir 9, utilisez des parenthèses : (-3) ** 2. [2] Contrairement à d'autres langages, les caractères spéciaux comme \\n ont la même signification entre guillemets (\"...\") ou entre",
+        "score": 0.17152
+      },
+      {
+        "id": "C057",
+        "fichier": "01-bases.pdf",
+        "page": 10,
+        "debut": 1031,
+        "fin": 1266,
+        "texte": "x comme \\n ont la même signification entre guillemets (\"...\") ou entre guillemets simples ('...'). La seule différence est que, dans une chaîne entre guillemets, il n'est pas nécessaire de protéger les guillemets simples et vice-versa.",
+        "score": 0.16365
+      },
+      {
+        "id": "C055",
+        "fichier": "01-bases.pdf",
+        "page": 10,
+        "debut": 347,
+        "fin": 756,
+        "texte": " sans apostrophe et une espace est insérée entre les éléments de telle sorte que vous pouvez facilement formater les choses, comme ceci : >>> i = 256*256 >>> print('The value of i is', i) The value of i is 65536 Le paramètre nommé end peut servir pour enlever le retour à la ligne ou pour terminer la ligne par une autre chaîne : >>> a, b = 0, 1 >>> while a < 1000: ... print(a, end=',') ... a, b = b, a+b ...",
+        "score": 0.15396
+      }
+    ],
+    "etat": "Score insuffisant",
+    "prompt": "Extraits du tutoriel Python\n\n\nQuestion de l'étudiant\nQuel est le prix d’un billet de train entre Tunis et Sousse ?\nRéponse attendue en français, très brève. Pour une question sur une méthode ou un opérateur, donne uniquement son nom ou son symbole. Réponds à chaque partie de la question. N'ajoute aucun exemple."
+  }
+]

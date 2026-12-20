@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mémo Python · Assistant documentaire</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#142c43;font:16px/1.48 "DejaVu Sans",sans-serif}main,header{max-width:1050px;margin:auto;padding:0 28px}header{display:flex;align-items:center;gap:12px;padding-top:25px;padding-bottom:20px}.logo{background:#13334a;color:#fff;font:bold 19px "DejaVu Sans Mono";border-radius:10px;padding:9px 10px}.brand{font-size:22px;font-weight:700;letter-spacing:-.8px}small,.sub{color:#50657a;font-size:14px}.live{margin-left:auto;color:#087465;font-size:14px;font-weight:600}.live:before{content:'●';margin-right:7px}nav{display:flex;gap:8px;border-bottom:1px solid #d5dfe7;margin-bottom:20px}button,input{font:inherit}button{cursor:pointer;border:0;border-radius:9px;background:#11685e;color:white;font-weight:600;padding:11px 18px}button:hover{filter:brightness(.92)}button:disabled{opacity:.65}nav button{background:transparent;color:#526379;border-radius:0;padding:10px 12px;border-bottom:3px solid transparent}nav button.active{color:#12655c;border-color:#12655c}section{margin:0 0 16px;background:white;border:1px solid #d9e1e7;border-radius:14px;padding:21px 24px}h1,h2,p{margin:0 0 10px}h1{font-size:24px;letter-spacing:-.65px}h2{font-size:18px;letter-spacing:-.35px}p:last-child{margin:0}.eyebrow{font:bold 12px/1.5 "DejaVu Sans";letter-spacing:1.4px;text-transform:uppercase;color:#147369;margin-bottom:6px}form{display:flex;gap:10px;margin:15px 0 3px}input{width:100%;min-width:0;border-radius:9px;padding:12px;border:1px solid #b4c3d2;color:#1b364f;outline-color:#148172}.soft{background:#e8f3f0;color:#106258;font-size:14px;padding:7px 10px}.answer{font-size:19px;white-space:pre-wrap;overflow-wrap:anywhere}.sources{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}a{color:#10665f;text-decoration:none}a:hover{text-decoration:underline}.src{border:1px solid #c9e1db;border-radius:7px;background:#f1f9f6;padding:5px 9px;font-size:14px;font-weight:600}.line,.row{display:flex;justify-content:space-between;gap:15px;align-items:center}.row,.chunk{padding-top:12px;margin-top:12px;border-top:1px solid #e1e8ec}.row a{font-size:15px}.row strong{display:block}.chunk p{margin-top:6px;white-space:pre-wrap;overflow-wrap:anywhere}.score{font:600 14px "DejaVu Sans Mono";color:#13685c}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stats div{background:#eff5f6;padding:12px;border-radius:8px}.stats strong{display:block;font-size:21px}.stats small{font-size:13px}#past button{display:block;text-align:left;width:100%;padding:10px 0;color:#294763;background:white;border-top:1px solid #e4eaef;border-radius:0;font-size:14px}#status{margin-top:8px;color:#11685e}summary{cursor:pointer;font-weight:600;color:#14695d}pre{font:14px/1.45 "DejaVu Sans Mono";white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:12px;border-radius:8px}#queryline{font-size:16px;font-weight:600;margin-top:6px}#reply{border-left:4px solid #15806e}.wide{margin-bottom:24px}#examples{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}footer{color:#576d80;font-size:13px;padding-bottom:25px} [hidden]{display:none!important}
+@media(max-width:600px){header,main{padding-left:13px;padding-right:13px}section{padding:16px}form{flex-direction:column}.stats{grid-template-columns:1fr 1fr}.row,.line{flex-wrap:wrap;gap:4px}h1{font-size:21px}.brand{font-size:19px}nav button{font-size:14px;padding:10px 6px}.live{font-size:12px}.chunk p{font-size:15px}}
+</style>
+<header><span class="logo">&gt;_</span><span class="brand">Mémo Python</span><span class="live">Modèles locaux</span></header>
+<main>
+<nav><button id="chatBtn" class="active">Assistant</button><button id="diagBtn">Corpus et index</button><button id="histBtn">Historique</button></nav>
+<div id="chat">
+<section id="ask"><div class="eyebrow">Tutoriel Python · 3 chapitres</div><h1>Que veux-tu comprendre en Python ?</h1>
+<form><input aria-label="Question" id="question" maxlength="400" minlength="2" placeholder="Pose une question sur le tutoriel…" required><button id="send">Rechercher</button></form>
+<div id="examples"><button class="soft">Comment vider une liste ?</button><button class="soft">À quoi sert le bloc finally ?</button></div>
+<div id="status" role="status"></div></section>
+<div id="answerbox" hidden>
+<section id="reply"><div class="line"><div class="eyebrow">Ta question</div><small id="model"></small></div><p id="queryline"></p><div class="eyebrow">Réponse</div><p id="answer" class="answer"></p><div id="refs"><small>Sources fournies au modèle · ouvrir la page</small><div id="sources" class="sources"></div></div></section>
+<section id="retrieval"><div class="eyebrow">Recherche documentaire</div><h2>Les 3 passages retrouvés</h2><p id="retrievedQ"></p><div id="hits"></div></section>
+<section><details><summary>Voir le contexte et la question</summary><pre id="prompt"></pre></details></section>
+</div></div>
+<div id="diag" hidden>
+<section id="docs"><div class="eyebrow">01 / Corpus</div><h2 id="docCount"></h2><div id="docList"></div></section>
+<section id="extract"><div class="eyebrow">02 / Extraction · 01-bases.pdf · page 1</div><h2>Avant nettoyage</h2><pre id="before"></pre><h2>Après nettoyage</h2><p id="after"></p></section>
+<section id="chunks"><div class="eyebrow">03 / Découpage</div><h2 id="sizes"></h2><div id="segments"></div></section>
+<section id="index"><div class="eyebrow">04 / Index vectoriel</div><h2>paraphrase-multilingual-MiniLM-L12-v2</h2><div class="stats" id="stats"></div></section>
+</div>
+<section hidden id="hist"><div class="line"><h2>Questions de cette session</h2><button id="clear" class="soft">Effacer</button></div><div id="past"></div></section>
+<footer>Asser Rhouma · Groupe 4 &nbsp; / &nbsp; Tutoriel de la Python Software Foundation</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+function elt(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
+function link(name,pg,label){let a=elt('a',label,'src');a.href='/corpus/'+encodeURIComponent(name)+'#page='+pg;a.target='_blank';a.rel='noopener';return a}
+function show(id){for(let n of ['chat','diag','hist']){$(n).hidden=n!==id;$(n+'Btn').classList.toggle('active',n===id)}}
+let past=JSON.parse(sessionStorage.getItem('memo')||'[]')
+function historyList(){$('past').replaceChildren();for(let item of past){let b=elt('button',item.question);b.onclick=()=>{render(item);show('chat')};$('past').append(b)}if(!past.length)$('past').append(elt('p','Aucune question pour le moment.'))}
+for(let n of ['chat','diag','hist'])$(n+'Btn').onclick=()=>{show(n);historyList()}
+$('clear').onclick=()=>{past=[];sessionStorage.removeItem('memo');historyList();$('answerbox').hidden=true;$('question').value=''}
+function chunks(target,items){$(target).replaceChildren();for(let p of items){let box=elt('div','','chunk'), line=elt('div','','line');line.append(elt('strong',p.id+' · '+p.fichier+' · p. '+p.page),elt('span',p.score!==undefined?'Score '+p.score.toFixed(3):'Caractères '+p.debut+'–'+p.fin,'score'));box.append(line,elt('p',p.texte));$(target).append(box)}}
+function render(d){$('answerbox').hidden=false;$('queryline').textContent=d.question;$('retrievedQ').textContent=d.question;$('answer').textContent=d.reponse;$('model').textContent=d.etat;$('sources').replaceChildren();$('refs').hidden=!d.sources.length;for(let p of d.sources)$('sources').append(link(p.fichier,p.page,p.id+' · '+p.fichier+' · p. '+p.page));chunks('hits',d.passages);$('prompt').textContent=d.prompt;$('question').value=''}
+document.querySelector('form').onsubmit=async ev=>{ev.preventDefault();let question=$('question').value.trim();if(question.length<2||$('send').disabled)return;$('send').disabled=true;$('status').textContent='Recherche et génération en cours…';$('answerbox').hidden=true;try{let r=await fetch('/question',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question})});if(!r.ok)throw Error();let d=await r.json();render(d);past.unshift(d);sessionStorage.setItem('memo',JSON.stringify(past));$('status').textContent=''}catch(e){$('status').textContent='Impossible de répondre. Vérifie que le serveur est actif.'}finally{$('send').disabled=false}}
+for(let btn of document.querySelectorAll('#examples button'))btn.onclick=()=>{$('question').value=btn.textContent;$('question').focus()}
+fetch('/diagnostic').then(r=>r.json()).then(d=>{$('docCount').textContent=d.documents.length+' PDF chargés · '+d.pages+' pages';for(let doc of d.documents){let row=elt('div','','row'),title=elt('div','');title.append(elt('strong',doc.titre),elt('small',doc.fichier+' · '+doc.pages+' pages'));row.append(title,link(doc.fichier,1,'Ouvrir le PDF ➜'));$('docList').append(row)}$('before').textContent=d.avant;$('after').textContent=d.apres;$('sizes').textContent=d.taille+' caractères maximum · '+d.chevauchement+' en commun';chunks('segments',d.morceaux);for(let [v,t] of [[d.total,'vecteurs'],[d.dimension,'dimensions'],['IndexFlatIP','FAISS'],[d.k,'Top-k']]){let div=elt('div','');div.append(elt('strong',v),elt('small',t));$('stats').append(div)}})
+</script>
+</html>
